@@ -9,6 +9,7 @@ mkdir -p "$LOG_DIR"
 
 {
     echo "--- run at $(date -u '+%F %T') UTC"
+    echo "windows utc: $(powershell.exe -NoProfile -Command "(Get-Date).ToUniversalTime().ToString('yyyy-MM-dd HH:mm:ss')" | tr -d '\r')"
     "$REPO/.venv/bin/python" "$REPO/base/download_omm.py"
     status=$?
     echo "exit code: $status"
