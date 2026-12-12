@@ -1,0 +1,7 @@
+# Base: daily download of catalogue data from CelesTrak
+requests
+
+# Scientific core, used across all mini-projects
+numpy
+pandas
+matplotlib

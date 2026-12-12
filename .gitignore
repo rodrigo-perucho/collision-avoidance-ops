@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- collision-avoidance-ops: raw data never goes in the repo (it lives in ~/data/two-days-ahead/) ---
+data/
+*.zip
+*.EOF
