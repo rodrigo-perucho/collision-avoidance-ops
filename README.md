@@ -17,7 +17,7 @@ Nothing is claimed as done until its "done when" test is met.
 
 | Part | What | Status |
 |---|---|---|
-| Base | Linux (WSL) environment, daily OMM download from CelesTrak | In progress: download running daily since 2026-12-12 |
+| Base | Linux (WSL) environment, daily OMM download from CelesTrak | Done: download running daily since 2026-12-12 |
 | A | Mini control room (Yamcs, XTCE database, replayed ESA conjunction warnings, alarms, manoeuvre procedure) | Not started |
 | B | Public catalogue in SQL, population analysis, Gabbard diagrams | Not started |
 | C | Error of public orbits (SGP4) vs Sentinel-3 precise orbits; propagator validation | Not started (needs collected data) |
